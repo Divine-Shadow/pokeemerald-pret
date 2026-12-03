@@ -1,3 +1,4 @@
+- Gameplay/Berry Blender: Restore RPM-based Pokéblock flavor scaling and rounding (commit pending).
 - Field/Dialogue: Let pre-held R reacquire ordinary dialogue fast-forward after intervening sounds and brief presentation waits (commit pending).
 - Tests: Cover pre-held R acquisition, post-presentation reacquisition, and release cancellation (commit pending).
 - Gameplay/NPCs: Organize all currently broker-available free beta stock into alphabetical held gear, one-use hold, type boost, evolution/form, medicine, resource, and all-stock views (commit pending).
